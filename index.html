@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fashionista online fashion store">
+    <title>Fashionista | Online Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#" class="logo">FASHIONISTA</a>
+
+            <form class="search-form" action="#" method="get">
+                <label for="search">Search products</label>
+                <input type="search" id="search" name="search" placeholder="Search products...">
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="nav-links">
+                <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="user-links">
+                <a href="#products">Cart</a>
+                <a href="#contact">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="hero" aria-label="Featured promotions">
+
+            <div class="hero-slide slide-one">
+                <div class="hero-content">
+                    <h1>Winter Sale Is Here!</h1>
+                    <p>Discover the latest fashion trends at amazing prices.</p>
+                    <a href="#products" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+
+            <div class="hero-slide slide-two">
+                <div class="hero-content">
+                    <h1>New Season, New Style</h1>
+                    <p>Explore our latest collection and upgrade your wardrobe.</p>
+                    <a href="#categories" class="shop-btn">Explore Now</a>
+                </div>
+            </div>
+
+            <div class="hero-slide slide-three">
+                <div class="hero-content">
+                    <h1>Special Deals Just for You</h1>
+                    <p>Find your favourite styles at special prices.</p>
+                    <a href="#products" class="shop-btn">View Collection</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="flash-sale">
+            <p>Flash Sale: Extra 20% OFF | Limited Time Only!</p>
+        </section>
+
+        <section class="categories" id="categories">
+            <h2>Shop By Category</h2>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+                    <img src="images/men.jpg" alt="Men's fashion collection">
+                    <h3>Men's Fashion</h3>
+                </article>
+
+                <article class="category-card">
+                    <img src="images/women.jpg" alt="Women's fashion collection">
+                    <h3>Women's Fashion</h3>
+                </article>
+
+                <article class="category-card">
+                    <img src="images/accessories.jpg" alt="Fashion accessories">
+                    <h3>Accessories</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="products" id="products">
+            <h2>Our Latest Products</h2>
+
+            <div class="shop-layout">
+
+                <aside class="filters" aria-label="Product filters">
+                    <h3>Filters</h3>
+
+                    <h4>Category</h4>
+                    <ul>
+                        <li><label><input type="checkbox"> Clothing</label></li>
+                        <li><label><input type="checkbox"> Shoes</label></li>
+                        <li><label><input type="checkbox"> Accessories</label></li>
+                    </ul>
+
+                    <h4>Price Range</h4>
+                    <ul>
+                        <li><label><input type="checkbox"> Under ₹500</label></li>
+                        <li><label><input type="checkbox"> ₹500 - ₹1000</label></li>
+                        <li><label><input type="checkbox"> Above ₹1000</label></li>
+                    </ul>
+
+                    <h4>Color</h4>
+                    <ul>
+                        <li><label><input type="checkbox"> Black</label></li>
+                        <li><label><input type="checkbox"> White</label></li>
+                        <li><label><input type="checkbox"> Blue</label></li>
+                    </ul>
+                </aside>
+
+                <div class="product-grid">
+
+                    <article class="product-card">
+                        <img src="images/product1.jpg" alt="Casual men's Overcoat">
+                        <h3>Dark Brown Double Breasted Overcoat</h3>
+                        <p>₹7,999</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product2.jpg" alt="Men's summer dress">
+                        <h3>Men's Summer Dress</h3>
+                        <p>₹1,999</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product3.jpg" alt="Double Breasted Maxi Overcoat">
+                        <h3>Double Breasted Maxi Overcoat</h3>
+                        <p>₹5,299</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product4.jpg" alt="Floral Print Midi Dress">
+                        <h3>Floral Print Midi Dress</h3>
+                        <p>₹2,499</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="reviews">
+            <h2>What Our Customers Say</h2>
+
+            <div class="testimonial-grid">
+
+                <article class="testimonial-card">
+                    <h3>Rahul Sharma</h3>
+                    <p class="stars">★★★★★</p>
+                    <p>Great quality and amazing shopping experience.</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <h3>Priya Singh</h3>
+                    <p class="stars">★★★★★</p>
+                    <p>Beautiful collection and affordable prices.</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <h3>Aman Verma</h3>
+                    <p class="stars">★★★★☆</p>
+                    <p>Good products and fast delivery experience.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get updates about new collections and special offers.</p>
+
+            <form action="#" method="post">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <section>
+                <h3>About Us</h3>
+                <p>Fashionista brings you the latest fashion trends at affordable prices.</p>
+            </section>
+
+            <section>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#main-content">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Customer Support</h3>
+                <ul>
+                    <li><a href="#contact">Help Center</a></li>
+                    <li><a href="#contact">Shipping Information</a></li>
+                    <li><a href="#contact">Returns</a></li>
+                    <li><a href="#contact">Privacy Policy</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Contact Us</h3>
+                <p>Email: support@fashionista.com</p>
+                <p>Phone: +91 8227890110</p>
+            </section>
+
+        </div>
+
+        <p class="copyright">© 2026 Fashionista. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
