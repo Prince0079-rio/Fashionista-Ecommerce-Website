@@ -89,7 +89,7 @@ Fashionista demonstrates the development of a responsive e-commerce website usin
 
 Author
 
-Student Name: [Your Name]
+Student Name: [Prince Kumar]
 
 Project: Fashionista – E-Commerce Store UI
 
